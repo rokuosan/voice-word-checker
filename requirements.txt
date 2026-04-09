@@ -24,7 +24,7 @@ numpy==2.2.6
 onnxruntime==1.23.2
 packaging==26.0
 protobuf==7.34.0
-Pygments==2.19.2
+Pygments==2.20.0
 PyYAML==6.0.3
 rich==14.3.3
 shellingham==1.5.4
