@@ -33,4 +33,4 @@ tokenizers==0.22.2
 tqdm==4.67.3
 typer==0.24.1
 typing_extensions==4.15.0
-yt-dlp==2026.3.3
+yt-dlp==2026.6.9
